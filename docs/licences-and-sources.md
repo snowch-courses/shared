@@ -2,7 +2,8 @@
 
 Do this check before a repository becomes public. Write the result into the course's repository.
 
-- [ ] **The course's own licence.** The first two courses say "All rights reserved". Moving does not change that. The owner decides any change. Say on the site what a reader may do.
+- [ ] **The course's own licence: MIT.** The owner decided on 24 December 2026 that every course here uses MIT, for its text, pictures, recordings and code. Put the `LICENSE` file in the new repository. Replace every "All rights reserved" and "no reuse licence" in the README, the pages, the PDFs and the downloads. Say on the site what a reader may do.
+- [ ] **Only what is ours is under MIT.** The licence cannot cover a text, picture or font that someone else made. Do the checks below first, because a licence once given to the public cannot be taken back for the copies people have.
 - [ ] **Text.** Look for sentences that are close to a textbook, an article or a website. Quotes are short, marked and have a source.
 - [ ] **Links to books and articles.** A link and a short description are fine. Copying a figure or a table needs its licence. For an open textbook, read its licence and follow the credit line it asks for.
 - [ ] **Pictures.** Made for the course, or with a licence and a credit.

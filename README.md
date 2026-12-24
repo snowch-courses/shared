@@ -19,4 +19,4 @@ This repository has what the courses share:
 
 ## Licence
 
-No licence is given yet. Public access does not give permission to reuse. The owner decides the licence.
+[MIT](LICENSE). The courses of this organisation use MIT too. Fonts and other parts that others made keep their own licences, and their notices stay with them.
